@@ -1,0 +1,290 @@
+:root {
+  --primary_color: #14162d;
+  --secondary_color: #cfa94e;
+  --orange_color: #f25334;
+  --white_color: rgb(255, 255, 255);
+  --background_color: #f1f3f2;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+}
+
+body::before {
+  display: block;
+  content: "";
+  height: 50px;
+}
+
+/* Animation Overflow  */
+.overflow_content {
+  overflow: hidden !important;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navbar  */
+.navbar_menu_icon {
+  font-size: 30px;
+  color: var(--primary_color);
+}
+
+/* .offcanvas {
+  width: 50%;
+}
+
+.offcanvas-start {
+  width: 80%;
+} */
+
+.offcanvas_logo {
+  height: 250px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.offcanvas_links {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  color: var(--primary_color);
+  font-style: normal;
+}
+
+.navbar_container {
+  border: 0.5px solid white;
+  border-radius: 50px;
+}
+
+.navbar_links {
+  color: var(--white_color);
+  font-weight: 600;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  font-size: 14px;
+}
+
+.navbar_logo {
+  height: 60px;
+  width: 60px;
+  object-fit: cover;
+}
+
+.navbar_title {
+  font-family: "PT Serif", serif;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--primary_color) !important;
+}
+
+.nav_items {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--primary_color) !important;
+}
+
+.navbar_btn {
+  background-color: var(--primary_color);
+  color: var(--white_color);
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* hero style  */
+.section_background {
+  background-color: var(--primary_color);
+}
+
+.section_spacing {
+  margin-top: 150px;
+}
+
+.section_titles {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 48px;
+}
+
+.gold_text {
+  color: var(--secondary_color);
+}
+
+.hero_image {
+  height: 80vh;
+  width: 100%;
+  object-fit: contain;
+}
+
+/* Services style  */
+.service_arrow_icon {
+  font-size: 25px;
+}
+
+.service_image {
+  height: 170px;
+  width: 100%;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+/* about style  */
+.about_image_one {
+  height: 300px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.about_image_two {
+  height: 600px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.outline_btn {
+  border-color: var(--primary_color);
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--primary_color);
+}
+
+/* Team style  */
+.team_card {
+  height: 350px;
+  width: 100%;
+  background-color: #14162dcf;
+  border-radius: 15px;
+}
+
+.team_image {
+  height: 350px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.team_title {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--white_color);
+}
+
+/* Fees style  */
+.fees_title {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Contact style  */
+.contact_us_image {
+  min-height: 500px;
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.contact_card {
+  min-height: 500px;
+  width: 100%;
+  background-color: #14162dcf;
+  border-radius: 15px;
+}
+
+.input_style {
+  border-radius: 20px;
+}
+
+/* Footer style  */
+.footer_container {
+  background-color: var(--primary_color);
+  border-top-left-radius: 100px;
+  border-top-right-radius: 100px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.footer_title {
+  font-size: 100px;
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  color: white;
+  font-style: normal;
+}
+
+.footer_icons_container {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--white_color);
+}
+
+.footer_icons {
+  font-size: 25px;
+  color: var(--secondary_color);
+}
+
+.footer_nav {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  color: white;
+  font-style: normal;
+}
+
+#home,
+#services,
+#about,
+#team,
+#fees,
+#contact {
+  scroll-margin-top: 150px;
+}
+
+@media screen and (max-width: 576px) {
+  .navbar_logo {
+    height: 40px;
+    width: 40px;
+  }
+
+  .hero_image {
+    height: 60vh;
+  }
+
+  .team_card {
+    height: 100%;
+  }
+
+  .section_spacing {
+    margin-top: 55px;
+  }
+
+  .section_titles {
+    font-size: 32px;
+  }
+
+  .footer_container {
+    border-top-left-radius: 40px;
+    border-top-right-radius: 40px;
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .footer_title {
+    font-size: 64px;
+  }
+}
