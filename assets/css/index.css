@@ -7,7 +7,7 @@
 }
 
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: "Poppins", sans-serif;
   font-weight: 400;
   font-style: normal;
   font-size: 15px;
@@ -98,9 +98,6 @@ a {
 }
 
 /* hero style  */
-.section_background {
-  background-color: var(--primary_color);
-}
 
 .section_spacing {
   margin-top: 150px;
@@ -163,7 +160,12 @@ a {
 .team_card {
   height: 350px;
   width: 100%;
-  background-color: #14162dcf;
+  background: linear-gradient(
+    to left,
+    #cfa647 0%,
+    rgba(207, 166, 71, 0.6) 40%,
+    rgba(207, 166, 71, 0) 100%
+  );
   border-radius: 15px;
 }
 
@@ -196,26 +198,11 @@ a {
   object-fit: cover;
 }
 
-.contact_card {
-  min-height: 500px;
-  width: 100%;
-  background-color: #14162dcf;
-  border-radius: 15px;
-}
-
 .input_style {
   border-radius: 20px;
 }
 
 /* Footer style  */
-.footer_container {
-  background-color: var(--primary_color);
-  border-top-left-radius: 100px;
-  border-top-right-radius: 100px;
-  padding-top: 100px;
-  padding-bottom: 100px;
-}
-
 .footer_title {
   font-size: 100px;
   font-family: "PT Serif", serif;
@@ -287,4 +274,55 @@ a {
   .footer_title {
     font-size: 64px;
   }
+}
+
+.avatar-wrap {
+  width: 300px;
+  aspect-ratio: 1;
+  position: relative;
+  border-radius: 50%;
+}
+
+/* 🔵 BLUE PARTIAL RING */
+.avatar-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 40deg,
+    #0f1433 0deg 290deg,
+    transparent 290deg 360deg
+  );
+
+  /* controls ring thickness */
+  -webkit-mask: radial-gradient(circle, transparent 62%, #000 63%);
+  mask: radial-gradient(circle, transparent 62%, #000 63%);
+}
+
+/* 🟡 GOLD FULL RING */
+.gold-ring {
+  position: absolute;
+  inset: 18px; /* spacing between blue & gold */
+  background: linear-gradient(
+    to left,
+    #cfa647 0%,
+    rgba(207, 166, 71, 0.6) 40%,
+    rgba(207, 166, 71, 0) 100%
+  );
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* 🖼 IMAGE */
+.gold-ring img {
+  width: 85%;
+  height: 85%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar_text {
+  color: var(--primary_color) !important;
 }
